@@ -1,0 +1,30 @@
+.Roblox {
+    background-color: gray;
+    width: 300px;
+    height: 450px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: white;               
+}
+
+input {
+    padding: 10px 40px;
+    display: flex;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 100px;
+    border-radius: 8px;
+    background: none;
+    border: 1px solid white;
+    text-align: center;
+} 
